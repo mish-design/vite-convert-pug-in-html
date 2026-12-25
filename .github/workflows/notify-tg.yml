@@ -18,6 +18,7 @@ jobs:
     uses: mish-design/.github/.github/workflows/notify-tg.yml@main
     with:
       runner: ubuntu-latest
-      tg_token: ${{ secrets.TG_TOKEN }}
       label: vite-convert-pug-in-html
       chat_id: ${{ vars.TG_CHAT_ID }}
+    secrets:
+      TG_TOKEN: ${{ secrets.TG_TOKEN }}
